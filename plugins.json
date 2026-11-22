@@ -220,14 +220,14 @@
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Idlix.cs3",
     "status": 1,
-    "version": 34,
+    "version": 35,
     "name": "Idlix",
     "internalName": "Idlix",
     "authors": [
       "TeKuma25"
     ],
     "description": "Nonton streaming film dan serial TV subtitle Indonesia terlengkap dari Idlix.",
-    "fileSize": 79641,
+    "fileSize": 79640,
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
     "language": "id",
     "tvTypes": [
@@ -236,9 +236,9 @@
       "Anime",
       "AsianDrama"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=z2.idlixku.com&sz=%size%",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-a62f3dfe40932e58253e8cd5ff05d2b225116d34be8a5e3f419b4d3202305b26"
+    "fileHash": "sha256-7d63ae7c606be1ad32427a42374ed5d0cb03d36c7233f29c4a4191d46aa592bc"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/IndoTV.cs3",
@@ -412,7 +412,7 @@
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Nimegami.cs3",
     "status": 1,
-    "version": 16,
+    "version": 17,
     "name": "Nimegami",
     "internalName": "Nimegami",
     "authors": [
@@ -429,7 +429,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=nimegami.id&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-9cb11072ed19f39455737f0d505dd3b8dc6c566881ea889f668de77933e9577d"
+    "fileHash": "sha256-cfd59abea9a0fed58a3d05a872798d62a1fdaeac9b960292d9445cc381250ce8"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonAnimeID.cs3",
@@ -477,14 +477,14 @@
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Oploverz.cs3",
     "status": 1,
-    "version": 58,
+    "version": 59,
     "name": "Oploverz",
     "internalName": "Oploverz",
     "authors": [
       "TeKuma25"
     ],
     "description": "Nonton anime subtitle Indonesia dari Oploverz dengan pilihan kualitas video.",
-    "fileSize": 60670,
+    "fileSize": 60448,
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
     "language": "id",
     "tvTypes": [
@@ -494,7 +494,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=oploverz.xin&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-b1cab387c6953c0c2d1b9f89877f12e9d144c55c8e7b941bfc150e9d23fef046"
+    "fileHash": "sha256-dceb0a07330c39841112191cc6277bddee7ff495bcce61c2bca488e3c2eac675"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Oppadrama.cs3",
