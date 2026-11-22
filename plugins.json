@@ -176,14 +176,14 @@
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Dutamovie.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "Dutamovie",
     "internalName": "Dutamovie",
     "authors": [
       "TeKuma25"
     ],
     "description": "Nonton streaming film bioskop sub Indo terlengkap dari DutaMovie.",
-    "fileSize": 37179,
+    "fileSize": 37189,
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
     "language": "id",
     "tvTypes": [
@@ -191,9 +191,9 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dutamovie21.im&sz=256",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dutamovie21.co.im&sz=256",
     "apiVersion": 1,
-    "fileHash": "sha256-a4886003ff97f4a14338adf6f5eb0d7461408c6fd60c94ae199511260ed8fe20"
+    "fileHash": "sha256-86785acfed6bb37ab537d9888eae5045368b7658b16983b6fd5a9639f6931742"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Gomunime.cs3",
@@ -434,14 +434,14 @@
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonAnimeID.cs3",
     "status": 1,
-    "version": 29,
+    "version": 30,
     "name": "NontonAnimeID",
     "internalName": "NontonAnimeID",
     "authors": [
       "TeKuma25"
     ],
     "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate gratis dari NontonAnimeID.",
-    "fileSize": 38117,
+    "fileSize": 39564,
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
     "language": "id",
     "tvTypes": [
@@ -451,7 +451,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=nontonanime.id&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-9beb61834b0664bedd9d3bb011fc23e2a7b58aa99249d24629d5ee94a01ad40f"
+    "fileHash": "sha256-753776fde360120d832e77a100b3090a5fdb1df41ae04ac0af7facbde20e0e7c"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonDrama.cs3",
