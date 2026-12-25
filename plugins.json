@@ -456,14 +456,14 @@
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonDrama.cs3",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "NontonDrama",
     "internalName": "NontonDrama",
     "authors": [
       "TeKuma25"
     ],
     "description": "Nonton streaming drama Asia, drama Korea, dan serial TV sub Indo dari NontonDrama (Dramamu).",
-    "fileSize": 29701,
+    "fileSize": 35185,
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
     "language": "id",
     "tvTypes": [
@@ -472,7 +472,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv.nontondrama.vip&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-f9c3e7046b442ac7263a6ad90abff5e25208960087846fe9ca987151d7514b0b"
+    "fileHash": "sha256-13eac7b606c53141dd57f4561f03ff2aa6cf82439f1a3c7fbcf2445c3457e6c4"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Oploverz.cs3",
